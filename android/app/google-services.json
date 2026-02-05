@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696836863160",
+    "project_id": "ngowebsite-6d243",
+    "storage_bucket": "ngowebsite-6d243.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696836863160:android:0f2ba110049dbae66c704d",
+        "android_client_info": {
+          "package_name": "com.example.ngo_website"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9_zNaPizoY_p06o9uCAmC6IBEJVqwHlg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
